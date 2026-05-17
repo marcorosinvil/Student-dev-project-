@@ -4,3 +4,4 @@
 4. J’ai créé un dépôt Git local.
 5. J’ai connecté le projet à GitHub.
 6. Difficulté rencontrée : comprendre les commandes Git.
+7. J’ai ajouté une nouvelle compétence dans le site.
