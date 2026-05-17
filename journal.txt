@@ -1,0 +1,6 @@
+1. J’ai créé le dossier du projet.
+2. J’ai créé le fichier index.html.
+3. J’ai ajouté une structure HTML simple.
+4. J’ai créé un dépôt Git local.
+5. J’ai connecté le projet à GitHub.
+6. Difficulté rencontrée : comprendre les commandes Git.
